@@ -2694,7 +2694,7 @@ function kpis(R){
   <div class="card kpi"><div class="lbl">Visiteurs du site (période)</div><div class="val">${NF.format(visNow)}</div><div class="det">${deltaHTML(visNow,visPrev)}</div></div>
   <div class="card kpi"><div class="lbl">Taux d'engagement</div><div class="val">${er==null?'n.d.':PF.format(er)}</div><div class="det">engagements / impressions, réseaux qui publient les impressions</div></div>
   <div class="card kpi"><div class="lbl">Dépense pub · coût par installation</div><div class="val">${EF.format(spent)}</div><div class="det">${inst?EF.format(spent/inst)+' / installation · '+NF.format(inst)+' installations':'aucune installation attribuée'}</div></div>
-  ${notes?`<div class="card kpi"><div class="lbl">Notes stores</div><div class="val" style="font-size:20px">${notes}</div><div class="det">note moyenne (nombre d'avis)</div></div>`:''}`;
+  ${notes?`<div class="card kpi"><div class="lbl">Notes stores</div><div class="val" style="font-size:20px">${notes}</div><div class="det">note moyenne (nombre de notes)</div></div>`:''}`;
 }
 
 /* ---------- tableaux ---------- */
@@ -2763,6 +2763,7 @@ else fetch('presitracker_stats.json').then(r=>r.json()).then(d=>load(d,'presitra
 </script>
 </body>
 </html>
+
 
 
 
